@@ -1,6 +1,6 @@
 # 31 — Record restore provenance in tags and history
 
-**Status:** TODO
+**Status:** IN PROGRESS
 **Phase:** 2 — Metadata, triage, and provenance
 **Depends on:** 14, 15
 **SRS:** §8

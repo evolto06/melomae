@@ -127,6 +127,7 @@ The validator rejects any other status value.
 | 62 | [Fetch ONNX Runtime from a live source](mvp/62-fetch-onnx-runtime-from-a-live-source.md) | DONE | — |
 | 63 | [Move to ONNX Runtime 1.31 and ort rc.15](mvp/63-move-to-onnx-runtime-1-31-and-ort-rc-15.md) | DONE | 62 |
 | 64 | [Turn off TF32 on the CUDA provider](mvp/64-turn-off-tf32-on-the-cuda-provider.md) | DONE | 63 |
+| 65 | [Choose TF32 by GPU generation](mvp/65-choose-tf32-by-gpu-generation.md) | TODO | 64 |
 
 ## Phase 2 — Metadata, triage, and provenance
 

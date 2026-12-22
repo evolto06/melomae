@@ -112,7 +112,7 @@ mod tests {
         fn new(tag: &str, bytes: &[u8]) -> Self {
             let path = std::env::temp_dir().join(format!(
                 "melomae-hash-{tag}-{}-{:?}",
-                std::process::id(),
+                std::time::UNIX_EPOCH.elapsed().unwrap().as_nanos(),
                 std::thread::current().id()
             ));
             File::create(&path).unwrap().write_all(bytes).unwrap();

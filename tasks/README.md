@@ -126,7 +126,7 @@ The validator rejects any other status value.
 | 61 | [Compare the four-minute peak with its total](mvp/61-compare-the-four-minute-peak-with-its-total.md) | TODO | 46 |
 | 62 | [Fetch ONNX Runtime from a live source](mvp/62-fetch-onnx-runtime-from-a-live-source.md) | DONE | — |
 | 63 | [Move to ONNX Runtime 1.31 and ort rc.15](mvp/63-move-to-onnx-runtime-1-31-and-ort-rc-15.md) | DONE | 62 |
-| 64 | [Turn off TF32 on the CUDA provider](mvp/64-turn-off-tf32-on-the-cuda-provider.md) | TODO | 63 |
+| 64 | [Turn off TF32 on the CUDA provider](mvp/64-turn-off-tf32-on-the-cuda-provider.md) | DONE | 63 |
 
 ## Phase 2 — Metadata, triage, and provenance
 
